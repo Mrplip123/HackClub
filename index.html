@@ -12,13 +12,13 @@
         if (names.length === 0) names = Array.from(document.querySelectorAll('#promptlist li')).map(li => li.textContent);
         if (names.length === 0) {
             let message = '';
-            if (points <= 10) message = 'You Suck!';
-            else if (points < 22) message = 'Practice More';
-            else if (points < 44) message = 'Halfway there';
-            else if (points < 66) message = 'Lock in cuh';
-            else if (points < 88) message = 'Pretty decent if I do say so myself';
+            if (points <= 18) message = 'You Suck!';
+            else if (points < 36) message = 'Practice More';
+            else if (points < 54) message = 'Halfway there';
+            else if (points < 72) message = 'Lock in cuh';
+            else if (points < 90) message = 'Pretty decent if I do say so myself';
             else message = 'You are a true Sigma!';
-            alert(`Your score was: ${points}/88. ${message}`);
+            alert(`Your score was: ${points}/90. ${message}`);
             return;
         }
         const index = Math.floor(Math.random() * names.length),
@@ -159,6 +159,8 @@
 <li>Permanent Vacuole : Plant-only organelle that plays a similar role to the lysosome in an animal cell</li>
 <li>Salivary Amylase : An enzyme your mouth releases in order to begin digestion early</li>
 <li>Thylecoids : Structure found in chloroplasts that do something</li>
+<li>Electron Microscope : A micrscope that uses beams of electrons rather than beams of light</li>
+<li>Electron Micrographs : Computer Images produced by Electron Microscopes</li>
 </ul>
     <h1>Supa Sigma Science App</h1>
     <h4>By: Adi</h4>
@@ -172,6 +174,6 @@
         <button onclick="alert('Nothing here')">Nothing to see here</button>
         <button><a href="https://mrplip123.github.io/Hackerclub/">Update Log</a></button>
     </div>
-    <p>Highest Score: Gabriel 57/88</p>
+    <p>Highest Score: Gabriel 57/90</p>
 </body>
 </html>
